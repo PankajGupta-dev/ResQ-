@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1082508265694",
+    "project_id": "resq-b6266",
+    "storage_bucket": "resq-b6266.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082508265694:android:6fa78be4835101fa82da4f",
+        "android_client_info": {
+          "package_name": "com.example.resq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjVtav24SC2y67VtmF6AVQC031kfgTpDk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
